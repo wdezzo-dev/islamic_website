@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #0a5c36;
+  --color-primary-light: #216b43;
+  --color-primary-dark: #004225;
+  --color-primary-container: #a8f3c1;
+  --color-on-primary: #ffffff;
+  --color-secondary: #735c00;
+  --color-secondary-container: #fed65b;
+  --color-on-secondary: #ffffff;
+  --color-background: #fbf9f5;
+  --color-surface: #fbf9f5;
+  --color-surface-container: #efeeea;
+  --color-surface-container-high: #eae8e4;
+  --color-surface-container-highest: #e4e2de;
+  --color-on-background: #1b1c1a;
+  --color-on-surface: #1b1c1a;
+  --color-on-surface-variant: #404941;
+  --color-outline: #707a71;
+  --color-outline-variant: #bfc9bf;
+  --color-error: #ba1a1a;
+  --color-gold: #d4a843;
+  --color-gold-light: #fed65b;
+  --color-cream: #f5f0e8;
+  --color-kaaba-gray: #4a4a4a;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-on-background);
+  font-family: 'Noto Sans Arabic', 'Arial', sans-serif;
+}
+
+::selection {
+  background-color: var(--color-primary-container);
+  color: var(--color-primary-dark);
+}
+
+.arabic-text {
+  font-family: 'Noto Sans Arabic', 'Arial', sans-serif;
+  line-height: 1.8;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
